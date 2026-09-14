@@ -1,0 +1,29 @@
+{
+  "credit_type": "PME_PMI",
+  "features": {
+    "Chiffre d'affaires mensuel (FCFA)": 15000000,
+    "Bénéfice net mensuel (FCFA)": 3500000,
+    "Charges fixes (FCFA)": 1200000,
+    "Crédits en cours (Montant FCFA)": 2000000,
+    "Crédits en cours (Nombre)": 1,
+    "Taux d'endettement (%)": 25.5,
+    "Flux de trésorerie (FCFA)": 2300000,
+    "Ancienneté de l'entreprise (années)": 5,
+    "Type d'activité": "Services",
+    "Clients principaux (dépendance)": "Faible",
+    "Contrats en cours (Nombre)": 3,
+    "Contrats en cours (Montant FCFA)": 5000000,
+    "Nombre d'employés": 8,
+    "Relation banque - Ancienneté (années)": 4,
+    "Relation banque - Qualité": "Bonne",
+    "Historique de remboursement (score /20)": 18,
+    "Mensualité de remboursement (FCFA)": 450000,
+    "Réputation locale": "Excellente",
+    "Garanties matérielles / personnelles (valeur FCFA)": 10000000,
+    "Assurance emprunteur": "Oui",
+    "Objet du crédit": "Investissement matériel",
+    "Montant du crédit (FCFA)": 8000000,
+    "Durée du crédit (mois)": 36,
+    "Conformité de déclaration": "Conforme"
+  }
+}

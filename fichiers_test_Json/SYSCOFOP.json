@@ -1,0 +1,27 @@
+{
+  "credit_type": "SYSCOFOP",
+  "features": {
+    "Situation matrimoniale": "Marié(e)",
+    "Profession": "Commerçante",
+    "Secteur d'activité": "Commerce",
+    "Cotisation moyenne mensuelle (FCFA)": 100000,
+    "Revenu mensuel (FCFA)": 600000,
+    "Nombre d'enfants à charge": 3,
+    "Statut d'emploi": "Indépendant",
+    "Possession d'actifs": "Stock",
+    "Autres sources de revenu (Type)": "Aucune",
+    "Autres sources de revenu (Montant FCFA)": 0,
+    "Montant du crédit (FCFA)": 1500000,
+    "Durée du crédit (mois)": 12,
+    "Taux d'intérêt (%)": 14.0,
+    "Objet du crédit": "Achat de stock",
+    "Garanties fournies": "Caution solidaire groupement",
+    "Valeur de la garantie (FCFA)": 1500000,
+    "Nombre de crédits antérieurs / cycles": 2,
+    "Nombre de retards de paiement": 0,
+    "Jours de retard maximum": 0,
+    "Statut du dernier crédit": "Remboursé",
+    "Fréquence des demandes de crédit": 1,
+    "Conformité de déclaration": "Conforme"
+  }
+}
